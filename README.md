@@ -34,7 +34,7 @@
 ```
 .
 ├── README.md                 本说明
-├── 项目讲解.md               项目设计与实现说明
+├── 设计说明.md               项目设计与实现说明
 ├── sql/init.sql              创建数据库、数据表和示例数据
 ├── backend/                  Spring Boot 后端
 │   ├── mvnw.cmd              Windows 下启动后端
@@ -126,4 +126,4 @@ http://localhost:5173
 - `mvnw.cmd` 无法运行：先在终端执行 `java -version`，确认 JDK 21 已安装并且 `JAVA_HOME` 配置正确。
 - `npm install` 失败：确认已安装 Node.js，并且当前网络可以访问 npm 仓库。
 
-更完整的运行问题和排查步骤见 `项目讲解.md`。
+更完整的运行问题和排查步骤见 `设计说明.md`。

@@ -45,7 +45,7 @@ INSERT INTO sys_user (username, password, role) VALUES
 ('admin', '$2y$10$iUeB.r2ugWzHxcVp.ijBU.15IZsLSH2snRZXjZw/hH5cuUItsCzyi', 'ADMIN'),
 ('user',  '$2y$10$wgSTtjO/GgMXTiA3iDKM2OVCDVMFP983s/Cy603cTUT9QbQSISDI6', 'USER');
 
--- 示例学生数据，方便演示分页和按班级统计。共 15 条，默认每页 10 条时会出现第 2 页。
+-- 示例学生数据，共 15 条，默认每页 10 条时会出现第 2 页。
 INSERT INTO student (student_no, name, gender, class_name, phone) VALUES
 ('20230001', '张三', '男', '计科2301', '13800000001'),
 ('20230002', '李四', '女', '计科2301', '13800000002'),
